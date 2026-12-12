@@ -18,5 +18,5 @@ In my free time, I learn through books and videos, train on new tools, and explo
 
 I'm open to new opportunities, collaborations, and conversations about tech.
 
-- LinkedIn: [https://www.linkedin.com/in/esther-bongui-308b88323](#)
-- Email: estherbongui@gmail.com<!--
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/esther-bongui-308b88323)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:estherbongui@gmail.com)
