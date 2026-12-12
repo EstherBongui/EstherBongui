@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi, I'm Esther! 
 
-<!--
-**EstherBongui/EstherBongui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Developer · B.Sc.A. in Computer Science**
 
-Here are some ideas to get you started:
+I build software that solves real problems. My focus is on understanding what people actually need and turning it into reliable, practical solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What drives me
+
+- **Needs first:** I start by understanding the problem before writing a single line of code.
+- **Always learning:** I keep developing my skills and pick up new technologies with curiosity.
+- **Growth mindset:** Every project is a chance to learn something and do better next time.
+
+## Beyond the code
+
+In my free time, I learn through books and videos, train on new tools, and explore skills outside my comfort zone. For me, staying curious is part of the job.
+
+## let’s walk together
+
+I'm open to new opportunities, collaborations, and conversations about tech.
+
+- LinkedIn: [https://www.linkedin.com/in/esther-bongui-308b88323](#)
+- Email: estherbongui@gmail.com<!--
